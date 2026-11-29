@@ -1,2 +1,1 @@
-
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/2d9aaa03-7c4a-449e-bf91-f107a72cc52b" />
+<img src="https://i.pinimg.com/736x/8c/13/65/8c1365f826fcf87b6cfdc717475da302.jpg" alt="Story pin image"/>
