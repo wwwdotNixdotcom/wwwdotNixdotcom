@@ -9,6 +9,8 @@
  <p><i> I DO swear often, if you're not comfortable with that be mindful of this fact when interacting. I tend to speak in a dialect at times as that is how i speak normally </i></p>
 <div align="right">
  <img src= "https://i.pinimg.com/originals/03/5d/2a/035d2abe511d0ac9198f9a4d5ac1829e.gif" width="500" alt="Medium image" />
+<div align="left">
+ <img src= "https://i.pinimg.com/736x/e9/22/d9/e922d94965960c5bac6c2d5b9d73a379.jpg"  width="500" alt="Medium image" /> 
 
  <div align="center">
 <h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨/𝙆𝙞𝙣𝙨</h1>
