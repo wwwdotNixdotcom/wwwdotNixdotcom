@@ -10,7 +10,7 @@
 <div align="right">
  <img src= "https://i.pinimg.com/originals/03/5d/2a/035d2abe511d0ac9198f9a4d5ac1829e.gif" width="500" alt="Medium image" />
  <div align="left">
- <h1>🚀 Project Title</h1>
+<p><i> Characters i remind my friend of -----></i></p>
 <div align="left">
  <img src= "https://i.pinimg.com/736x/e9/22/d9/e922d94965960c5bac6c2d5b9d73a379.jpg"  width="500" alt="Medium image" /> 
 
