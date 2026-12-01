@@ -2,5 +2,6 @@
 <img src="https://github.com/user-attachments/assets/519b310a-a00b-42c1-84dc-79fd7b67c7bd"  width="30%" alt="First image" />
  <img src="https://github.com/user-attachments/assets/b6f4c08c-d626-4b20-ac3b-d64e12482787" width="30%" alt="Second image" /> 
 <div align="center">
-  <summary> 𓏲﹕  𝑨𝒍𝒍 𝒕𝒉𝒆 𝒕𝒉𝒊𝒏𝒈𝒔 𝒘𝒆 𝒄𝒐𝒖𝒍𝒅 𝒇𝒆𝒂𝒓 𝒊𝒏 𝒕𝒉𝒊𝒔 𝒘𝒐𝒓𝒍𝒅, 𝒂𝒏𝒅 𝒘𝒆 𝒑𝒊𝒄𝒌 Love  ﹕⸝⸝ </summary> <br>
+  <summary> 𓏲﹕  𝑨𝒍𝒍 𝒕𝒉𝒆 𝒕𝒉𝒊𝒏𝒈𝒔 𝒘𝒆 𝒄𝒐𝒖𝒍𝒅 𝒇𝒆𝒂𝒓 𝒊𝒏 𝒕𝒉𝒊𝒔 𝒘𝒐𝒓𝒍𝒅, 𝒂𝒏𝒅 𝒘𝒆 𝒑𝒊𝒄𝒌 Love  ﹕⸝⸝ </summary> <br>   <b>Surprise!</b> This text stays hidden until clicked.
+</details>
 
