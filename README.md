@@ -8,4 +8,4 @@
 <p><i> Very talkative around friends and will most definitely interact with you then but feel free to say hi if im on my own! </i></p>
  <p><i> I DO swear often, if you're not comfortable with that be mindful of this fact when interacting. I tend to speak in a dialect at times as that is how i speak normally </i></p>
  <div align="center">
-<b></b> SOME FAV CHARS OF MINE <br>
+<h1>FANDOMS I'M IN</h1>
