@@ -4,4 +4,6 @@
 <div align="center">
   <summary> 𓏲﹕  𝑨𝒍𝒍 𝒕𝒉𝒆 𝒕𝒉𝒊𝒏𝒈𝒔 𝒘𝒆 𝒄𝒐𝒖𝒍𝒅 𝒇𝒆𝒂𝒓 𝒊𝒏 𝒕𝒉𝒊𝒔 𝒘𝒐𝒓𝒍𝒅, 𝒂𝒏𝒅 𝒘𝒆 𝒑𝒊𝒄𝒌 Love  ﹕⸝⸝ </summary> <br>   
 </details>
+<!-- Takes up half the width of the page -->
+<img  src="https://i.pinimg.com/736x/9b/26/d6/9b26d6ff68088438ac23a4d335fac7c1.jpg" width="50%" alt="Half-width image" />
 
