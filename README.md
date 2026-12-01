@@ -8,3 +8,4 @@
 <img src= "https://github.com/user-attachments/assets/4639c756-853d-4d0a-be3d-b408c185ee38" width="50%" alt="Half-width image" />
 <div align="center">
   <p><i> Often quiet if not all the time. Not really the person to talk to if you want to vent or if your feelings are easily hurt.</i></p>
+<p><i> Very talkative around friends and will most definitely interact with you then but feel free to sat hi! </i></p>
