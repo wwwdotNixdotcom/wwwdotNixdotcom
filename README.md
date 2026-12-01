@@ -7,4 +7,4 @@
   <p><i> Often quiet sometimes if not all the time. Not really the person to talk to if you want to vent or if your feelings are easily hurt.</i></p>
 <p><i> Very talkative around friends and will most definitely interact with you then but feel free to sat hi! </i></p>
  <div align="center">
-# SOME FAV CHARS OF MINE
+<b></b> SOME FAV CHARS OF MINE
