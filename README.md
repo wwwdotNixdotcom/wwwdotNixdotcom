@@ -8,8 +8,3 @@
 <p><i> Very talkative around friends and will most definitely interact with you then but feel free to say hi if im on my own! </i></p>
  <div align="center">
 <b></b> SOME FAV CHARS OF MINE <br>
-<summary><b>Click to reveal secret text</b></summary>
-
-Here is the hidden content! You can put bold text, lists, or even code blocks inside here.
-
-</dhjhkhs>
