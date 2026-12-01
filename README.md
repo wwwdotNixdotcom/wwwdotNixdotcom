@@ -12,6 +12,8 @@
  <img src= "https://i.pinimg.com/originals/03/5d/2a/035d2abe511d0ac9198f9a4d5ac1829e.gif" width="500" alt="Medium image" /> <h1>JOLTEON</h1> 
    <div align="right">
  <h1>ALEX KELLER</h1> <img src= "https://i.pinimg.com/736x/e9/22/d9/e922d94965960c5bac6c2d5b9d73a379.jpg"  width="500" alt="Medium image" />
+ <div align="left">
+  <h1>MEL MEDARA</h1> <img src= "https://github.com/user-attachments/assets/b7431a8d-b91c-4994-8c41-b2ba03df0aea"   width="500" alt="Medium image" />
 
  <div align="center">
 <h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨/𝙆𝙞𝙣𝙨</h1>
