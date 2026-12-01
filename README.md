@@ -13,7 +13,7 @@
    <div align="right">
  <h1>ALEX KELLER</h1> <img src= "https://i.pinimg.com/736x/e9/22/d9/e922d94965960c5bac6c2d5b9d73a379.jpg"  width="500" alt="Medium image" />
  <div align="left">
-  <h1>MEL MEDARA</h1> <img src="https://github.com/user-attachments/assets/a2481e08-d092-491a-a11f-dd64bfbb33b3" width="500"alt="Medium image" />  
+  <h1>MEL MEDARDA</h1> <img src="https://github.com/user-attachments/assets/a2481e08-d092-491a-a11f-dd64bfbb33b3" width="500"alt="Medium image" />  
  
  <div align="center">
 <h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨/𝙆𝙞𝙣𝙨</h1>
