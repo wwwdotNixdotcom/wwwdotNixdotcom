@@ -17,4 +17,11 @@
 <div align="right">
    <h1>Mikasa Ackerman</h1> <img src="https://i.pinimg.com/originals/7c/47/b5/7c47b52b623cfb298834115050689b3b.gif" width="500"alt="Medium image" />  
  <div align="center">
-<h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨</h1>
+<h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨, 𝘽𝙤𝙪𝙣𝙙𝙖𝙧𝙞𝙚𝙨 𝙖𝙣𝙙 𝙡𝙞𝙠𝙚𝙨</h1>
+<div align="center">
+ <p><i>ꜰᴀɴᴅᴏᴍꜱ: COD, The Life series, Dc, Marvel, Invader Zim, Project Hail Mary, The Gray man, Transformers, Arcane, Naruto, Silent Voice, The Witcher, Voltron, Among the sleep, Disenchantment, Sonic, Blue exorcist, saiki K, spy X family, Studio gihibli, TMNT, HTTYD, MHA, The Little prince & more</i></p>
+ 
+  <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: The basic DNI - No transphobes, racists, homophobes, misogynistic beliefs, Please ask before you vent to me, Use common sense preferably </i></p>
+ 
+  <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: I enjoy, reading, astronomy, Greek mythology, playing games( Sky:cotl, roblox, minecraft, among us, pony town and more), listening to music - Some favourite artists of mine are billie eilish, tyler the creator, Burna boy, All time low, Nirvana, Nico collins & more, I also enjoy baking/cooking and photogaphy </i></p>
+  
