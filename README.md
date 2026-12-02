@@ -14,6 +14,7 @@
  <h1>ALEX KELLER</h1> <img src= "https://i.pinimg.com/736x/e9/22/d9/e922d94965960c5bac6c2d5b9d73a379.jpg"  width="500" alt="Medium image" />
  <div align="left">
   <h1>MEL MEDARDA</h1> <img src="https://i.pinimg.com/originals/6a/d9/c5/6ad9c523c7e2dda5ae53be8ee9dc3782.gif" width="500"alt="Medium image" />  
- 
+<div align="right">
+   <h1>Mikasa Ackerman</h1> <img src="https://i.pinimg.com/originals/7c/47/b5/7c47b52b623cfb298834115050689b3b.gif" width="500"alt="Medium image" />  
  <div align="center">
 <h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨</h1>
