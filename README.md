@@ -16,4 +16,4 @@
   <h1>MEL MEDARDA</h1> <img src="https://i.pinimg.com/originals/6a/d9/c5/6ad9c523c7e2dda5ae53be8ee9dc3782.gif" width="500"alt="Medium image" />  
  
  <div align="center">
-<h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨/𝙆𝙞𝙣𝙨</h1>
+<h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨</h1>
