@@ -26,3 +26,5 @@
   <p><i>ʟɪᴋᴇꜱ: I enjoy, reading, astronomy, Greek mythology, playing games( Sky:cotl, roblox, minecraft, among us, pony town and more), listening to music - Some favorite artists of mine are billie eilish, tyler the creator, Burna boy, All time low, Nirvana, Nico collins & more, I also enjoy baking/cooking and photography </i></p>
   
   <p><i>ꜰᴀᴠᴏʀɪᴛᴇ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ: Alex Keller- Farah Karim - Kyle 'Gaz' Garrick - Call of Duty,|| Silver The Hedgehog - Sonic,|| Bumblebee- Ratchet- iron hide, nitro zeus - Transformers|| Bill Cipher - Gravity Falls|| Dib - Invade Zim||Mel- Jinx- ekko - Arcane||Lance- Shiro- Kolivan - Voltron|| & More </i></p>
+  <div align="center">
+  <h1>𝑻𝒉𝒂𝒏𝒌𝒔 𝑭𝒐𝒓 𝑹𝒆𝒂𝒅𝒊𝒏𝒈 !</h1>
