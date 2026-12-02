@@ -29,5 +29,5 @@
   
   <div align="center">
    <!-- Takes up half the width of the page -->
-<img src="https://github.com/user-attachments/assets/b9de4c84-1d69-4194-9f8a-4ca19bcfe994" width="50%" alt="Half-width image" /> />
+<img src=" width="50%" alt="Half-width image" /> />
 <h1>𝑻𝒉𝒂𝒏𝒌𝒔 𝑭𝒐𝒓 𝑹𝒆𝒂𝒅𝒊𝒏𝒈 !</h1>
