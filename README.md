@@ -19,7 +19,7 @@
  <div align="center">
 <h1>𝙁𝙖𝙣𝙙𝙤𝙢𝙨, 𝘽𝙤𝙪𝙣𝙙𝙖𝙧𝙞𝙚𝙨 𝙖𝙣𝙙 𝙡𝙞𝙠𝙚𝙨</h1>
 <div align="center">
- <p><i>ꜰᴀɴᴅᴏᴍꜱ: COD, The Life series, Dc, Marvel, Invader Zim, Project Hail Mary, The Gray man, Transformers, Arcane, Naruto, Silent Voice, The Witcher, Voltron, Among the sleep, Disenchantment, Sonic, Blue exorcist, saiki K, spy X family, Studio gihibli, TMNT, HTTYD, MHA, The Little prince & more</i></p>
+ <p><i>ꜰᴀɴᴅᴏᴍꜱ: COD, The Life series, Dc, Marvel, Invader Zim, Project Hail Mary, The Gray man, Transformers, Arcane, Naruto, Silent Voice, The Witcher, Voltron, Among the sleep, Disenchantment, Sonic, Blue exorcist, saiki K, spy X family, Studio gihibli, TMNT, HTTYD, MHA, The Little prince, The Pitt & more</i></p>
  
   <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: The basic DNI - No transphobes, racists, homophobes, misogynistic beliefs, Please ask before you vent to me, Use common sense preferably </i></p>
  
