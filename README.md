@@ -23,5 +23,6 @@
  
   <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: The basic DNI - No transphobes, racists, homophobes, misogynistic beliefs, Please ask before you vent to me, Use common sense preferably </i></p>
  
-  <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: I enjoy, reading, astronomy, Greek mythology, playing games( Sky:cotl, roblox, minecraft, among us, pony town and more), listening to music - Some favourite artists of mine are billie eilish, tyler the creator, Burna boy, All time low, Nirvana, Nico collins & more, I also enjoy baking/cooking and photogaphy </i></p>
+  <p><i>ʟɪᴋᴇꜱ: I enjoy, reading, astronomy, Greek mythology, playing games( Sky:cotl, roblox, minecraft, among us, pony town and more), listening to music - Some favorite artists of mine are billie eilish, tyler the creator, Burna boy, All time low, Nirvana, Nico collins & more, I also enjoy baking/cooking and photography </i></p>
   
+  <p><i>ꜰᴀᴠᴏʀɪᴛᴇ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ: Alex Keller- Farah Karim - Kyle 'Gaz' Garrick - Call of Duty,|| Silver The Hedgehog - Sonic,|| Bumblebee- Ratchet- iron hide, nitro zeus - Transformers|| Bill Cipher - Gravity Falls|| Dib - Invade Zim||Mel- Jinx- ekko - Arcane||Lance- Shiro- Kolivan - Voltron|| & More </i></p>
