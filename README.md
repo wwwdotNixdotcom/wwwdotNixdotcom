@@ -5,6 +5,7 @@
   <summary> 𓏲﹕  𝑨𝒍𝒍 𝒕𝒉𝒆 𝒕𝒉𝒊𝒏𝒈𝒔 𝒘𝒆 𝒄𝒐𝒖𝒍𝒅 𝒇𝒆𝒂𝒓 𝒊𝒏 𝒕𝒉𝒊𝒔 𝒘𝒐𝒓𝒍𝒅, 𝒂𝒏𝒅 𝒘𝒆 𝒑𝒊𝒄𝒌 Love  ﹕⸝⸝ </summary> <br>   
 </details>
   <p><i> Often quiet sometimes if not all the time. Not really the person to talk to if you want to vent or if your feelings are easily hurt.</i></p>
+  <p><i> If you have a problem with me, talk to me about it. Not doing so will cause more issues than if you did tell me.</i>
 <p><i> Very talkative around friends and will most definitely interact with you then but feel free to say hi if im on my own! </i></p>
  <p><i> I DO swear often, if you're not comfortable with that be mindful of this fact when interacting. I tend to speak in a dialect at times as that is how i speak normally </i></p>
   <div align="left">
@@ -22,6 +23,7 @@
  <p><i>ꜰᴀɴᴅᴏᴍꜱ: COD, The Life series, Dc, Marvel, Invader Zim, Project Hail Mary, The Gray man, Transformers, Arcane, Naruto, Silent Voice, The Witcher, Voltron, Among the sleep, Disenchantment, Sonic, Blue exorcist, saiki K, spy X family, Studio gihibli, TMNT, HTTYD, MHA, The Little prince, The Pitt & more</i></p>
  
   <p><i>ʙᴏᴜɴᴅᴀʀɪᴇꜱ: The basic DNI - No transphobes, racists, homophobes, misogynistic beliefs, Please ask before you vent to me, Use common sense preferably </i></p>
+   <p><i> If you cannot fathom taking my boundaries into account then that's very unfortunate for you</i>
  
   <p><i>ʟɪᴋᴇꜱ: I enjoy, reading, astronomy, Greek mythology, playing games( Sky:cotl, roblox, minecraft, among us, pony town and more), listening to music - Some favorite artists of mine are billie eilish, tyler the creator, Burna boy, All time low, Nirvana, Nico collins & more, I also enjoy baking/cooking and photography </i></p>
   
